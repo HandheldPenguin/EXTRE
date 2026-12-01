@@ -1,0 +1,12 @@
+{
+  "versionCode": 34,
+  "versionName": "1.3.3",
+  "downloadUrl": "https://github.com/HandheldPenguin/EXTRE/releases/download/v1.3.3-code34/EXTRE-v1.3.3-20261201-225349.apk",
+  "sha256": "b7c8a963902db3490be3e58137687b5ba6a92fe1fb578086709d9f6f15e3efc1",
+  "sizeBytes": 6083679,
+  "minSdk": 29,
+  "changelog": {
+    "zh": "新增应用自身更新入口，点击设置页底部版本号与作者署名检查更新。\n检测到新版本时显示亮点，并展示版本号与更新日志。\n下载期间显示进度并禁用取消；退出应用后继续后台下载并显示通知。\n下载完成后提示安装，点击安装按钮或完成通知进入系统安装流程。\n支持下载完整性、版本及原签名校验，防止损坏或不兼容的安装包进入安装流程。\n本次为更新功能测试包，不加密、不额外压缩。",
+    "en": "Added app updates: tap the version and author group at the bottom of Settings to check for updates.\nAvailable updates show a dot, the new version and release notes.\nDownloads show progress with Cancel disabled and continue in the background with a notification when the app is closed.\nAfter downloading, tap Install or the completion notification to open the Android installation flow.\nDownload integrity, version and original signing certificate checks prevent corrupted or incompatible packages from proceeding to installation.\nThis is a test build without obfuscation or additional recompression."
+  }
+}

@@ -1,9 +1,9 @@
 {
-  "versionCode": 42,
-  "versionName": "1.4.2",
-  "downloadUrl": "https://github.com/HandheldPenguin/EXTRE/releases/download/v1.4.2/EXTRE-v1.4.2-20261202-091529.apk",
-  "sha256": "3a42fe4f39d28443da94c693ce55eac34e95f8baca59270ba07383e038e68e2f",
-  "sizeBytes": 6135079,
+  "versionCode": 43,
+  "versionName": "1.4.3",
+  "downloadUrl": "https://github.com/HandheldPenguin/EXTRE/releases/download/v1.4.3/EXTRE-v1.4.3-20261202-102802.apk",
+  "sha256": "1b375c3baa67e07a6f88a0782964a7dc9961d1097bd3cafa60664313b426cbb0",
+  "sizeBytes": 6143955,
   "minSdk": 29,
   "changelog": {
     "zh": ">优化「功耗限制」的限制效果与响应速度\r\n\r\n>现在开始「极度」支持在线升级\r\n  在设置中点击版本号可检测新版并进行升级\r\n\r\n>更新窗口中支持查看当前版本更新内容\r\n\r\n>优化部分界面视觉效果\r\n",

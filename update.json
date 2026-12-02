@@ -1,12 +1,12 @@
 {
-  "versionCode": 44,
-  "versionName": "1.4.4",
-  "downloadUrl": "https://github.com/HandheldPenguin/EXTRE/releases/download/v1.4.4/EXTRE-v1.4.4-20261202-121457.apk",
-  "sha256": "9f5cfb7699d446ae8ef945e52a7e9cb907a16096a1475e6c62ad35a7da93d1de",
-  "sizeBytes": 4508594,
+  "versionCode": 45,
+  "versionName": "1.4.5",
+  "downloadUrl": "https://github.com/HandheldPenguin/EXTRE/releases/download/v1.4.5/EXTRE-v1.4.5-20261202-133904.apk",
+  "sha256": "4cfaedb78522da38dce0346d087d39bcb320ca090f6cddfd19142827ad93b0a6",
+  "sizeBytes": 4513354,
   "minSdk": 29,
   "changelog": {
-    "zh": ">优化「功耗限制」的限制效果与响应速度\r\n\r\n>「极度」现在开始支持在线升级\r\n  在设置中点击版本号，即可检测新版并进行升级\r\n\r\n>更新窗口中支持查看当前版本更新内容\r\n\r\n>优化部分界面效果\r\n",
+    "zh": ">优化「功耗限制」的限制效果与响应速度\r\n\r\n>「极度」现在支持在线升级\r\n  在设置中点击版本号，即可检测新版并进行升级\r\n\r\n>更新窗口中支持查看当前版本更新内容\r\n\r\n>优化部分界面效果\r\n",
     "en": ">Improved the effectiveness and response speed of 「Power Limits」\r\n\r\n>「EXTRE」 now supports online updates\r\n  Tap the version number in Settings to check for a new version and update\r\n\r\n>View the current version’s release notes in the update window\r\n\r\n>Improved some interface visuals\r\n"
   }
 }

@@ -1,12 +1,13 @@
 {
-  "versionCode": 45,
-  "versionName": "1.4.5",
-  "downloadUrl": "https://github.com/HandheldPenguin/EXTRE/releases/download/v1.4.5/EXTRE-v1.4.5-20261203-004123.apk",
-  "sha256": "11d4d2245978044bfb71bcb8b817571d7d7c41f0670c971bbdc8283d53215bde",
-  "sizeBytes": 4514426,
+  "versionCode": 48,
+  "versionName": "1.4.8",
+  "packageTimeTag": "20261205-000539",
+  "downloadUrl": "https://github.com/HandheldPenguin/EXTRE/releases/download/v1.4.8/EXTRE-v1.4.8-20261205-000539.apk",
+  "sha256": "3b7edd8aba39acda7a58835bb5734b09bb0d9e8d7ddc7a3db2858228fdc5d2be",
+  "sizeBytes": 4585933,
   "minSdk": 29,
   "changelog": {
-    "zh": "20261203\r\n\r\n>优化「功耗限制」的限制效果与响应速度\r\n\r\n>「极度」现在支持在线升级\r\n  在设置中点击版本号，即可检测新版并进行升级\r\n\r\n>更新窗口中支持查看当前版本更新内容\r\n\r\n>优化部分界面效果\r\n\r\n>修复新加入的滚动动画在部分场景下失效",
-    "en": "20261203\r\n\r\n>Improved the effectiveness and response speed of 「Power Limits」\r\n\r\n>「EXTRE」 now supports online updates\r\n  Tap the version number in Settings to check for a new version and update\r\n\r\n>View the current version’s release notes in the update window\r\n\r\n>Improved some interface visuals\r\n\r\n>Fixed the newly added scrolling animation not working in some scenarios"
+    "zh": "20261205【重点更新，请仔细阅读】\r\n\r\n>修复1.4.8版本中\r\n   部分处理器的核心不支持下限调节的问题\r\n\r\n>「极度」现在支持设置处理器下限，可用于锁定最大性能\r\n   该功能根据处理器自动识别，不代表所有设备都支持\r\n   当设备支持时，在调频面板的下限处会出现可调节节点\r\n  \r\n   为避免冲突\r\n   当「动态调频」开启时，下限不允许调节\r\n\r\n>补齐手柄操作\r\n  在调频面板中，按住X键+方向左右即可调节下限\r\n  在更新面板中，右摇杆支持滚动查看更新日志\r\n   LR/ZLZR 同样支持滚动查看\r\n  \r\n>新增临时ROOT方案的识别和支持\r\n\r\n>增加处理器适配，「极度」现在支持更多设备的调节\r\n\r\n>优化运行时内存占用\r\n\r\n>优化在线更新检测机制\r\n\r\n>修复性能监控悬浮窗在游戏中偶尔消失的情况",
+    "en": "20261205【Important update, please read carefully】\r\n\r\n>Fixed an issue in version 1.4.8\r\n   where some processor cores could not adjust their minimum frequency\r\n\r\n>「EXTRE」 now supports setting processor minimum frequencies to lock in maximum performance\r\n   Support is detected automatically for each processor; not all devices support this feature\r\n   On supported devices, an adjustable handle appears at the lower end of each frequency slider\r\n  \r\n   To prevent conflicts\r\n   Minimum frequencies cannot be adjusted while 「Dynamic Frequency」 is enabled\r\n\r\n>Expanded controller support\r\n  In the frequency panel, hold X and press left/right to adjust the minimum frequency\r\n  In the update panel, use the right stick to scroll through the release notes\r\n   LR/ZLZR also support scrolling\r\n  \r\n>Added detection and support for temporary ROOT access\r\n\r\n>Expanded processor compatibility: 「EXTRE」 now supports frequency adjustments on more devices\r\n\r\n>Optimized runtime memory usage\r\n\r\n>Improved online update detection\r\n\r\n>Fixed the performance monitoring overlay occasionally disappearing during games"
   }
 }

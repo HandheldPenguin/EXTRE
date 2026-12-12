@@ -1,13 +1,13 @@
 {
-  "versionCode": 54,
-  "versionName": "1.5.4",
-  "packageTimeTag": "20261210-080818",
-  "downloadUrl": "https://github.com/HandheldPenguin/EXTRE/releases/download/v1.5.4/EXTRE-v1.5.4-20261210-080818.apk",
-  "sha256": "cd5588e51d90550414ecb38d6e24e104a9b19694a410f78ee1dc5194915b5d74",
-  "sizeBytes": 4619228,
+  "versionCode": 56,
+  "versionName": "1.5.6",
+  "packageTimeTag": "20261212-231346",
+  "downloadUrl": "https://github.com/HandheldPenguin/EXTRE/releases/download/v1.5.6/EXTRE-v1.5.6-20261212-231346.apk",
+  "sha256": "e7bb6528be4ca42c18fd7d0ec17233780b5e13989c980f73c7c92c621a0a8302",
+  "sizeBytes": 4654832,
   "minSdk": 29,
   "changelog": {
-    "zh": "20261210\r\n\r\n>新增功能「启用NPU」，在设置中开启\r\n   该功能为Qualcomm Q8处理器设备专用\r\n   可用于提升模拟器的超分与补帧效率\r\n\r\n   功能参考The412Banner实现，感谢\r\n\r\n>优化应用配置的切换速度\r\n\r\n   —————————————————————\r\n\r\n1.5.2-20261209\r\n\r\n>优化预估续航算法\r\n\r\n>优化界面布局效果\r\n   自动隐藏部分暂时无用选项，以保持界面简洁\r\n\r\n>优化部分操作响应缓慢问题\r\n\r\n>修复部分设备偶发的短暂帧数检测为0\r\n\r\n>修复部分设备运行Azahar RF时，帧数检测为0\r\n\r\n   —————————————————————\r\n\r\n1.5.0-20261206\r\n\r\n>修复1.4.8版本中\r\n   部分处理器的核心不支持下限调节\r\n\r\n>修复1.4.8版本中\r\n   部分设备切换应用配置切换失效\r\n\r\n>修复自动匹配功耗档位的功能失效\r\n\r\n>修复部分设备预估续航的功能失效\r\n\r\n>修复部分情况下在线更新反复失败\r\n   若本次更新出现下载失败，可以先本地安装\r\n\r\n>适配Immersive Mode\r\n   现在于游戏中，通过长按磁贴开启配置面板时会更加流畅\r\n\r\n>补齐手柄操作，在调频面板中\r\n   点击Y键可以单独开关「动态调频」\r\n   右摇杆支持进行档位的切换\r\n\r\n>优化英文的语言布局\r\n\r\n>更新面板中支持英文版更新日志的独立显示",
-    "en": "20261210\r\n\r\n>Added 「Enable NPU」 in Settings\r\n  For Qualcomm Q8 devices only\r\n  Boosts emulator super-res. & frame interpolation efficiency\r\n\r\n  Based on work by The412Banner — thanks!\r\n\r\n>Faster app profile switching\r\n\r\n   —————————————————————\r\n\r\n1.5.2-20261209\r\n\r\n>Improved est. runtime\r\n\r\n>Improved UI layout\r\n   Auto-hide unneeded options for a cleaner UI\r\n\r\n>Reduced delays in some actions\r\n\r\n>Fixed brief false 0 FPS readings on some devices\r\n\r\n>Fixed 0 FPS in Azahar RF on some devices\r\n\r\n   —————————————————————\r\n\r\n1.5.0-20261206\r\n\r\n>Fixed a 1.4.8 issue\r\n   Min. freq. unavailable on some CPU cores\r\n\r\n>Fixed a 1.4.8 issue\r\n   App profiles not switching on some devices\r\n\r\n>Fixed auto power-limit range detection\r\n\r\n>Fixed est. runtime on some devices\r\n\r\n>Fixed repeated update failures\r\n   If this download fails, install the APK locally\r\n\r\n>Added Immersive Mode support\r\n   Smoother Config panel launch via tile long-press in games\r\n\r\n>Added Freq. panel gamepad controls\r\n   Y: toggle 「Dynamic freq.」\r\n   Right stick: change steps\r\n\r\n>Improved English layout\r\n\r\n>Added separate English notes in the Update panel"
+    "zh": "20261213\r\n\r\n>新增适配RG DDS\r\n\r\n>新增功能「充电上限」\r\n   调用系统的充电分离功能实现\r\n   当设备支持时会自动显示选项\r\n\r\n>优化设置菜单分类\r\n\r\n>修复部分机型监控面板布局错位\r\n\r\n>修复部分机型模式识别逻辑\r\n\r\n—————————————————————\r\n\r\n1.5.5-20261212\r\n\r\n>优化设备NPU的识别逻辑及开启流程\r\n\r\n>更新主界面监控面板显示项目及布局\r\n\r\n>优化英文版界面布局\r\n\r\n>修复部分设备无法调整处理器频率下限\r\n\r\n—————————————————————\r\n\r\n1.5.4-20261210\r\n\r\n>新增功能「启用NPU」，在设置中开启\r\n   该功能为Qualcomm Q8处理器设备专用\r\n   可用于提升模拟器的超分与补帧效率\r\n\r\n   功能参考The412Banner实现，感谢\r\n\r\n>优化应用配置的切换速度",
+    "en": "20261213\r\n\r\n>Added RG DDS support\r\n\r\n>Added 「Charge limit」\r\n   Uses system charging bypass\r\n   Shown on supported devices\r\n\r\n>Reorganized Settings sections\r\n\r\n>Fixed monitor layout on some models\r\n\r\n>Fixed mode detection on some models\r\n\r\n—————————————————————\r\n\r\n1.5.5-20261212\r\n\r\n>Optimized device NPU detection & enable flow\r\n\r\n>Updated home monitor items & layout\r\n\r\n>Improved English UI layout\r\n\r\n>Fixed min. freq. control on some devices\r\n\r\n—————————————————————\r\n\r\n1.5.4-20261210\r\n\r\n>Added 「Enable NPU」 in Settings\r\n  For Qualcomm Q8 devices only\r\n  Boosts emulator super-res. & frame interpolation efficiency\r\n\r\n  Based on work by The412Banner — thanks!\r\n\r\n>Faster app profile switching"
   }
 }

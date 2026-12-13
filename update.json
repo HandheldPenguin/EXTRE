@@ -1,10 +1,10 @@
 {
   "versionCode": 56,
   "versionName": "1.5.6",
-  "packageTimeTag": "20261213-235836",
-  "downloadUrl": "https://github.com/HandheldPenguin/EXTRE/releases/download/v1.5.6/EXTRE-v1.5.6-20261213-235836.apk",
-  "sha256": "8773c390e1e6d1e5eb1df54490ae09bf4a71383ea4e89675269a189c00da3cc0",
-  "sizeBytes": 4665860,
+  "packageTimeTag": "20261214-003611",
+  "downloadUrl": "https://github.com/HandheldPenguin/EXTRE/releases/download/v1.5.6/EXTRE-v1.5.6-20261214-003611.apk",
+  "sha256": "cbc0923d1e8d21312cba67b2f52ba4bf7df1ae2e68db005c89b35c2062e795f8",
+  "sizeBytes": 4667604,
   "minSdk": 29,
   "changelog": {
     "zh": "20261214\r\n\r\n>新增适配机型RG DDS\r\n   功能保持一致，支持上下限调频与功耗限制\r\n\r\n>新增功能「充电限制」\r\n   调用系统的充电分离功能实现\r\n   当设备支持时，会自动显示选项\r\n\r\n>设置中新增分类「专属功能」\r\n   为部分设备特别适配的功能会出现在此分类中\r\n\r\n>优化功耗限制逻辑\r\n\r\n>修复部分机型监控面板布局错位\r\n\r\n>修复偶现的即时配置保存后通知丢失问题\r\n\r\n>修复偶现的悬浮窗消失无法恢复\r\n\r\n>修复部分机型模式识别逻辑\r\n\r\n—————————————————————\r\n\r\n1.5.5-20261212\r\n\r\n>优化设备NPU的识别逻辑及开启流程\r\n\r\n>更新主界面监控面板显示项目及布局\r\n\r\n>优化英文版界面布局\r\n\r\n>修复部分设备无法调整处理器频率下限\r\n\r\n—————————————————————\r\n\r\n1.5.4-20261210\r\n\r\n>新增功能「启用NPU」，在设置中开启\r\n   该功能为Qualcomm Q8处理器设备专用\r\n   可用于提升模拟器的超分与补帧效率\r\n\r\n   功能参考The412Banner实现，感谢\r\n\r\n>优化应用配置的切换速度",

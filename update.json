@@ -1,13 +1,13 @@
 {
-  "versionCode": 62,
-  "versionName": "1.6.2",
-  "packageTimeTag": "20261219-105547",
-  "downloadUrl": "https://github.com/HandheldPenguin/EXTRE/releases/download/v1.6.2/EXTRE-v1.6.2-20261219-105547.apk",
-  "sha256": "e6926998351b93e056ba0f1a912f89bca58ea1f32dd20e91a8578ef71e0d9729",
-  "sizeBytes": 4867220,
+  "versionCode": 63,
+  "versionName": "1.6.3",
+  "packageTimeTag": "20261220-035149",
+  "downloadUrl": "https://github.com/HandheldPenguin/EXTRE/releases/download/v1.6.3/EXTRE-v1.6.3-20261220-035149.apk",
+  "sha256": "19fc353c7820752d63460e68c0da60a447140f3298c579fba81025167ac61e11",
+  "sizeBytes": 4957420,
   "minSdk": 29,
   "changelog": {
-    "zh": "20261219\r\n\r\n>新增功能「GPU驱动导入」\r\n   在配置中可以为任意应用添加开源GPU驱动\r\n   自动识别机型开放，不代表所有设备支持\r\n\r\n>新增功能「解除限制」\r\n   可快速跳转应用信息界面\r\n   点击右上角菜单可解除系统安全策略限制\r\n\r\n>优化功耗限制模式效率\r\n\r\n>取消应用配置列表中的版本号显示\r\n   现在改为显示已挂载的GPU驱动版本\r\n\r\n—————————————————————\r\n\r\n1.6.0-20261216\r\n\r\n>新增功耗限制模式「范围」\r\n   切换后可选择功耗上下限区间\r\n   手柄操作时，可按Y键位切换模式\r\n\r\n>修复部分设备匹配功耗档位错误\r\n\r\n—————————————————————\r\n\r\n1.5.8-20261215\r\n\r\n>加入新的功耗限制算法\r\n   新算法会根据处理器自行匹配调节策略\r\n   实现更精准快速的功耗限制\r\n\r\n>补齐部分操作完成后的提示\r\n\r\n>修复部分设备匹配功耗档位错误\r\n\r\n>修复偶现的「风扇自启停」检测失效\r\n\r\n>修复偶现的悬浮窗消失无法恢复",
-    "en": "20261219\r\n\r\n>Added 「GPU drv. import」\r\n   Add open-source GPU drivers to any app profile\r\n   Auto-detected by model; support varies\r\n\r\n>Added 「Unrestrict」\r\n   Open App info directly\r\n   Top-right menu → Allow restricted settings\r\n\r\n>Improved power-limit efficiency\r\n\r\n>Removed app versions from the profile list\r\n   Now shows the active GPU drv. version\r\n\r\n—————————————————————\r\n\r\n1.6.0-20261216\r\n\r\n>Added 「Range」 mode for power limits\r\n   Set min. & max. power\r\n   Gamepad: press Y to switch modes\r\n\r\n>Fixed incorrect power-limit ranges on some devices\r\n\r\n—————————————————————\r\n\r\n1.5.8-20261215\r\n\r\n>Added new power-limit control\r\n   Auto-selects a tuning strategy for the processor\r\n   Faster, more precise power limiting\r\n\r\n>Added missing completion notices\r\n\r\n>Fixed incorrect power-limit ranges on some devices\r\n\r\n>Fixed occasional 「Fan auto」 detection failure\r\n\r\n>Fixed occasional overlay loss with failed recovery"
+    "zh": "20261220\r\n\r\n>新增设置选项「GPU驱动挂载」\r\n   开启后才可以使用「GPU驱动」功能\r\n\r\n>GPU驱动挂载流程\r\n   切换驱动不再需要自行结束应用进程\r\n\r\n>修复部分设备GPU驱动挂载无效\r\n\r\n>修复部分GPU驱动不识别\r\n\r\n—————————————————————\r\n\r\n1.6.2-20261219\r\n\r\n>新增功能「GPU驱动导入」\r\n   在配置中可以为任意应用添加开源GPU驱动\r\n   自动识别机型开放，不代表所有设备支持\r\n\r\n>新增功能「解除限制」\r\n   可快速跳转应用信息界面\r\n   点击右上角菜单可解除系统安全策略限制\r\n\r\n>优化功耗限制模式效率\r\n\r\n>取消应用配置列表中的版本号显示\r\n   现在改为显示已挂载的GPU驱动版本\r\n\r\n—————————————————————\r\n\r\n1.6.0-20261216\r\n\r\n>新增功耗限制模式「范围」\r\n   切换后可选择功耗上下限区间\r\n   手柄操作时，可按Y键位切换模式\r\n\r\n>修复部分设备匹配功耗档位错误",
+    "en": "20261220\r\n\r\n>Added 「GPU drv. mount」 setting\r\n   Enable it to use 「GPU drv.」\r\n\r\n>GPU drv. mounting\r\n   No need to manually stop the app when switching drivers\r\n\r\n>Fixed GPU drv. mount failures on some devices\r\n\r\n>Fixed detection of some GPU drivers\r\n\r\n—————————————————————\r\n\r\n1.6.2-20261219\r\n\r\n>Added 「GPU drv. import」\r\n   Add open-source GPU drivers to any app profile\r\n   Auto-detected by model; support varies\r\n\r\n>Added 「Unrestrict」\r\n   Open App info directly\r\n   Top-right menu → Allow restricted settings\r\n\r\n>Improved power-limit efficiency\r\n\r\n>Removed app versions from the profile list\r\n   Now shows the active GPU drv. version\r\n\r\n—————————————————————\r\n\r\n1.6.0-20261216\r\n\r\n>Added 「Range」 mode for power limits\r\n   Set min. & max. power\r\n   Gamepad: press Y to switch modes\r\n\r\n>Fixed incorrect power-limit ranges on some devices"
   }
 }

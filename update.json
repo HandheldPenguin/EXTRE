@@ -1,10 +1,10 @@
 {
   "versionCode": 63,
   "versionName": "1.6.3",
-  "packageTimeTag": "20261220-035149",
-  "downloadUrl": "https://github.com/HandheldPenguin/EXTRE/releases/download/v1.6.3/EXTRE-v1.6.3-20261220-035149.apk",
-  "sha256": "19fc353c7820752d63460e68c0da60a447140f3298c579fba81025167ac61e11",
-  "sizeBytes": 4957420,
+  "packageTimeTag": "20261220-043551",
+  "downloadUrl": "https://github.com/HandheldPenguin/EXTRE/releases/download/v1.6.3/EXTRE-v1.6.3-20261220-043551.apk",
+  "sha256": "0925367fa2864f7db6bcb5e13198d13f83ec7f90048576675c125327f3be90f9",
+  "sizeBytes": 4960448,
   "minSdk": 29,
   "changelog": {
     "zh": "20261220\r\n\r\n>新增设置选项「GPU驱动挂载」\r\n   开启后才可以使用「GPU驱动」功能\r\n\r\n>GPU驱动挂载流程\r\n   切换驱动不再需要自行结束应用进程\r\n\r\n>修复部分设备GPU驱动挂载无效\r\n\r\n>修复部分GPU驱动不识别\r\n\r\n—————————————————————\r\n\r\n1.6.2-20261219\r\n\r\n>新增功能「GPU驱动导入」\r\n   在配置中可以为任意应用添加开源GPU驱动\r\n   自动识别机型开放，不代表所有设备支持\r\n\r\n>新增功能「解除限制」\r\n   可快速跳转应用信息界面\r\n   点击右上角菜单可解除系统安全策略限制\r\n\r\n>优化功耗限制模式效率\r\n\r\n>取消应用配置列表中的版本号显示\r\n   现在改为显示已挂载的GPU驱动版本\r\n\r\n—————————————————————\r\n\r\n1.6.0-20261216\r\n\r\n>新增功耗限制模式「范围」\r\n   切换后可选择功耗上下限区间\r\n   手柄操作时，可按Y键位切换模式\r\n\r\n>修复部分设备匹配功耗档位错误",

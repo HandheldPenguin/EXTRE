@@ -1,13 +1,13 @@
 {
-  "versionCode": 64,
-  "versionName": "1.6.4",
-  "packageTimeTag": "20261221-003656",
-  "downloadUrl": "https://github.com/HandheldPenguin/EXTRE/releases/download/v1.6.4/EXTRE-v1.6.4-20261221-003656.apk",
-  "sha256": "2889d0d30e54f3124a99a6840af0fb3384b38dca90f6a8967c7643654936c1fe",
-  "sizeBytes": 4976824,
+  "versionCode": 65,
+  "versionName": "1.6.5",
+  "packageTimeTag": "20261223-025349",
+  "downloadUrl": "https://github.com/HandheldPenguin/EXTRE/releases/download/v1.6.5/EXTRE-v1.6.5-20261223-025349.apk",
+  "sha256": "85bfa9ee8564e5ce6af95be50e9d19992d2273bc38286042fbd02870846aad2b",
+  "sizeBytes": 5009576,
   "minSdk": 29,
   "changelog": {
-    "zh": "20261221\r\n\r\n>优化双屏设备显示逻辑\r\n\r\n>悬浮窗在双屏设备使用时\r\n   支持选择显示的屏幕\r\n\r\n>修复部分GPU驱动挂载兼容性\r\n\r\n—————————————————————\r\n\r\n1.6.3-20261220\r\n\r\n>新增设置选项「GPU驱动挂载」\r\n   开启后才可以使用「GPU驱动」功能\r\n\r\n>优化GPU驱动挂载流程\r\n   切换驱动不再需要自行结束应用进程\r\n\r\n>修复部分设备GPU驱动挂载无效\r\n\r\n>修复部分GPU驱动不识别\r\n\r\n—————————————————————\r\n\r\n1.6.2-20261219\r\n\r\n>新增功能「GPU驱动导入」\r\n   在配置中可以为任意应用添加开源GPU驱动\r\n   自动识别机型开放，不代表所有设备支持\r\n\r\n>新增功能「解除限制」\r\n   可快速跳转应用信息界面\r\n   点击右上角菜单可解除系统安全策略限制\r\n\r\n>优化功耗限制模式效率\r\n\r\n>取消应用配置列表中的版本号显示\r\n   现在改为显示已挂载的GPU驱动版本",
-    "en": "20261221\r\n\r\n>Improved dual-screen display handling\r\n\r\n>Overlay on dual-screen devices\r\n   Choose which screen shows the overlay\r\n\r\n>Fixed mount issues with some GPU drivers\r\n\r\n—————————————————————\r\n\r\n1.6.3-20261220\r\n\r\n>Added 「GPU drv. mount」 setting\r\n   Enable it to use 「GPU drv.」\r\n\r\n>Improved GPU drv. mounting\r\n   No need to manually stop the app when switching drivers\r\n\r\n>Fixed GPU drv. mount failures on some devices\r\n\r\n>Fixed detection of some GPU drivers\r\n\r\n—————————————————————\r\n\r\n1.6.2-20261219\r\n\r\n>Added 「GPU drv. import」\r\n   Add open-source GPU drivers to any app profile\r\n   Auto-detected by model; support varies\r\n\r\n>Added 「Unrestrict」\r\n   Open App info directly\r\n   Top-right menu → Allow restricted settings\r\n\r\n>Improved power-limit efficiency\r\n\r\n>Removed app versions from the profile list\r\n   Now shows the active GPU drv. version"
+    "zh": "20261222\r\n\r\n>双屏设备的监控悬浮窗\r\n   新增「自动模式」\r\n   可自动跟随应用显示\r\n   新增「双屏模式」\r\n   可分别检测两个屏幕的帧数\r\n\r\n>双屏设备新增功能「启动屏幕」\r\n   可选择「极度」启动于哪块屏幕\r\n\r\n>优化双屏设备各场景识别逻辑\r\n\r\n>修复RP DUO系列的「风扇自启停」支持\r\n\r\n—————————————————————\r\n\r\n1.6.4-20261221\r\n\r\n>优化双屏设备显示逻辑\r\n\r\n>悬浮窗在双屏设备使用时\r\n   支持选择显示的屏幕\r\n\r\n>修复部分GPU驱动挂载兼容性\r\n\r\n—————————————————————\r\n\r\n1.6.3-20261220\r\n\r\n>新增设置选项「GPU驱动挂载」\r\n   开启后才可以使用「GPU驱动」功能\r\n\r\n>优化GPU驱动挂载流程\r\n   切换驱动不再需要自行结束应用进程\r\n\r\n>修复部分设备GPU驱动挂载无效\r\n\r\n>修复部分GPU驱动不识别",
+    "en": "20261222\r\n\r\n>Dual-screen perf. overlay\r\n   Added 「Auto Same」 & 「Auto Other」\r\n   Overlay follows the active app\r\n   Added 「Dual」 mode\r\n   Tracks FPS on each screen separately\r\n\r\n>Added 「Launch screen」 for dual-screen devices\r\n   Choose where 「EXTRE」 opens\r\n\r\n>Improved dual-screen detection across scenarios\r\n\r\n>Fixed 「Auto fan control」 support for RP DUO models\r\n\r\n—————————————————————\r\n\r\n1.6.4-20261221\r\n\r\n>Improved dual-screen display handling\r\n\r\n>Overlay on dual-screen devices\r\n   Choose which screen shows the overlay\r\n\r\n>Fixed mount issues with some GPU drivers\r\n\r\n—————————————————————\r\n\r\n1.6.3-20261220\r\n\r\n>Added 「GPU drv. mount」 setting\r\n   Enable it to use 「GPU drv.」\r\n\r\n>Improved GPU drv. mounting\r\n   No need to manually stop the app when switching drivers\r\n\r\n>Fixed GPU drv. mount failures on some devices\r\n\r\n>Fixed detection of some GPU drivers"
   }
 }

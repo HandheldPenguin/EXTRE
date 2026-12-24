@@ -1,13 +1,13 @@
 {
-  "versionCode": 65,
-  "versionName": "1.6.5",
-  "packageTimeTag": "20261223-025349",
-  "downloadUrl": "https://github.com/HandheldPenguin/EXTRE/releases/download/v1.6.5/EXTRE-v1.6.5-20261223-025349.apk",
-  "sha256": "85bfa9ee8564e5ce6af95be50e9d19992d2273bc38286042fbd02870846aad2b",
-  "sizeBytes": 5009576,
+  "versionCode": 66,
+  "versionName": "1.6.6",
+  "packageTimeTag": "20261224-212102",
+  "downloadUrl": "https://github.com/HandheldPenguin/EXTRE/releases/download/v1.6.6/EXTRE-v1.6.6-20261224-212102.apk",
+  "sha256": "44ce98f7c45e6047407e213784a9001dcc2a8ab8368660a25be53e933c0d7541",
+  "sizeBytes": 5009584,
   "minSdk": 29,
   "changelog": {
-    "zh": "20261222\r\n\r\n>双屏设备的监控悬浮窗\r\n   新增「自动模式」\r\n   可自动跟随应用显示\r\n   新增「双屏模式」\r\n   可分别检测两个屏幕的帧数\r\n\r\n>双屏设备新增功能「启动屏幕」\r\n   可选择「极度」启动于哪块屏幕\r\n\r\n>优化双屏设备各场景识别逻辑\r\n\r\n>修复RP DUO系列的「风扇自启停」支持\r\n\r\n—————————————————————\r\n\r\n1.6.4-20261221\r\n\r\n>优化双屏设备显示逻辑\r\n\r\n>悬浮窗在双屏设备使用时\r\n   支持选择显示的屏幕\r\n\r\n>修复部分GPU驱动挂载兼容性\r\n\r\n—————————————————————\r\n\r\n1.6.3-20261220\r\n\r\n>新增设置选项「GPU驱动挂载」\r\n   开启后才可以使用「GPU驱动」功能\r\n\r\n>优化GPU驱动挂载流程\r\n   切换驱动不再需要自行结束应用进程\r\n\r\n>修复部分设备GPU驱动挂载无效\r\n\r\n>修复部分GPU驱动不识别",
-    "en": "20261222\r\n\r\n>Dual-screen perf. overlay\r\n   Added 「Auto Same」 & 「Auto Other」\r\n   Overlay follows the active app\r\n   Added 「Dual」 mode\r\n   Tracks FPS on each screen separately\r\n\r\n>Added 「Launch screen」 for dual-screen devices\r\n   Choose where 「EXTRE」 opens\r\n\r\n>Improved dual-screen detection across scenarios\r\n\r\n>Fixed 「Auto fan control」 support for RP DUO models\r\n\r\n—————————————————————\r\n\r\n1.6.4-20261221\r\n\r\n>Improved dual-screen display handling\r\n\r\n>Overlay on dual-screen devices\r\n   Choose which screen shows the overlay\r\n\r\n>Fixed mount issues with some GPU drivers\r\n\r\n—————————————————————\r\n\r\n1.6.3-20261220\r\n\r\n>Added 「GPU drv. mount」 setting\r\n   Enable it to use 「GPU drv.」\r\n\r\n>Improved GPU drv. mounting\r\n   No need to manually stop the app when switching drivers\r\n\r\n>Fixed GPU drv. mount failures on some devices\r\n\r\n>Fixed detection of some GPU drivers"
+    "zh": "20261224\r\n\r\n>优化双屏设备各场景识别逻辑\r\n\r\n>优化双屏设备监控悬浮窗检测逻辑\r\n\r\n—————————————————————\r\n\r\n1.6.5-20261222\r\n\r\n>双屏设备的监控悬浮窗\r\n   新增「自动模式」\r\n   可自动跟随应用显示\r\n   新增「双屏模式」\r\n   可分别检测两个屏幕的帧数\r\n\r\n>双屏设备新增功能「启动屏幕」\r\n   可选择「极度」启动于哪块屏幕\r\n\r\n>优化双屏设备各场景识别逻辑\r\n\r\n>修复RP DUO系列的「风扇自启停」支持\r\n\r\n—————————————————————\r\n\r\n1.6.4-20261221\r\n\r\n>优化双屏设备显示逻辑\r\n\r\n>悬浮窗在双屏设备使用时\r\n   支持选择显示的屏幕\r\n\r\n>修复部分GPU驱动挂载兼容性",
+    "en": "20261224\r\n\r\n>Improved dual-screen detection across scenarios\r\n\r\n>Improved dual-screen perf. overlay detection\r\n\r\n—————————————————————\r\n\r\n1.6.5-20261222\r\n\r\n>Dual-screen perf. overlay\r\n   Added 「Auto Same」 & 「Auto Other」\r\n   Overlay follows the active app\r\n   Added 「Dual」 mode\r\n   Tracks FPS on each screen separately\r\n\r\n>Added 「Launch screen」 for dual-screen devices\r\n   Choose where 「EXTRE」 opens\r\n\r\n>Improved dual-screen detection across scenarios\r\n\r\n>Fixed 「Auto fan control」 support for RP DUO models\r\n\r\n—————————————————————\r\n\r\n1.6.4-20261221\r\n\r\n>Improved dual-screen display handling\r\n\r\n>Overlay on dual-screen devices\r\n   Choose which screen shows the overlay\r\n\r\n>Fixed mount issues with some GPU drivers"
   }
 }
